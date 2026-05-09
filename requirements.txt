@@ -1,0 +1,7 @@
+PyQt6
+PyQt6-WebEngine
+MetaTrader5
+pyautogui
+websockets
+requests
+pyinstaller
